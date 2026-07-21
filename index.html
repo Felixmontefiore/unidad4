@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameZone - Registro</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Curso de ingreso a facultad</h1>
+        <p>Registrate para entrar a la mejor facultad de CABA</p>
+    </header>
+
+    <main>
+
+        <!-- ================= REGISTRO ================= -->
+
+        <section>
+
+            <h2>Formulario de Registro</h2>
+
+            <form action="https://formspree.io/f/TU_ENDPOINT" method="POST">
+
+                <fieldset>
+
+                    <legend>Datos personales</legend>
+
+                    <label for="nombre">Nombre completo</label><br>
+                    <input type="text" id="nombre" name="nombre" required placeholder="Juan Pérez" autocomplete="name">
+
+                    <br><br>
+
+                    <label for="email">Correo electrónico</label><br>
+                    <input type="email" id="email" name="email" required placeholder="correo@gmail.com"
+                        autocomplete="email">
+
+                    <br><br>
+
+                    <label for="password">Contraseña</label><br>
+                    <input type="password" id="password" name="password" required minlength="8"
+                        autocomplete="new-password">
+
+                    <br><br>
+
+                    <label for="edad">Edad</label><br>
+                    <input type="number" id="edad" name="edad" required min="13" max="100">
+
+                    <br><br>
+
+                    <label for="fecha">Fecha de nacimiento</label><br>
+                    <input type="date" id="fecha" name="fecha" required">
+
+                </fieldset>
+
+                <br>
+
+                <fieldset>
+
+                    <legend>Información adicional</legend>
+
+                    <label for="usuario">Nombre de usuario</label><br>
+
+                    <input type="text" id="usuario" name="usuario" required placeholder="gamer123"
+                        pattern="[A-Za-z0-9]{5,12}" minlength="5" maxlength="12">
+
+                    <br><br>
+
+                    <label for="pais">País</label><br>
+
+                    <select id="pais" name="pais" required>
+
+                        <option value="">Seleccione</option>
+
+                        <option>Argentina</option>
+                        <option>Brasil</option>
+                        <option>Chile</option>
+                        <option>Uruguay</option>
+                        <option>Paraguay</option>
+
+                    </select>
+
+                    <br><br>
+
+                    <label for="ciudad">Ciudad</label><br>
+
+                    <input list="ciudades" id="ciudad" name="ciudad" placeholder="Ciudad">
+
+                    <datalist id="ciudades">
+
+                        <option value="Buenos Aires">
+                        <option value="Córdoba">
+                        <option value="Rosario">
+                        <option value="Mendoza">
+                        <option value="La Plata">
+
+                    </datalist>
+
+                    <br><br>
+
+                    <p>Género</p>
+
+                    <input type="radio" id="masculino" name="genero" value="Masculino" required>
+                    <label for="masculino">Masculino</label>
+
+                    <input type="radio" id="femenino" name="genero" value="Femenino">
+                    <label for="femenino">Femenino</label>
+
+                    <input type="radio" id="otro" name="genero" value="Otro">
+                    <label for="otro">Otro</label>
+
+                    <br><br>
+
+                    <p>Intereses</p>
+
+                    <input type="checkbox" id="fps" name="intereses" value="FPS">
+                    <label for="fps">FPS</label>
+
+                    <input type="checkbox" id="deportes" name="intereses" value="Deportes">
+                    <label for="deportes">Deportes</label>
+
+                    <input type="checkbox" id="aventura" name="intereses" value="Aventura">
+                    <label for="aventura">Aventura</label>
+
+                    <input type="checkbox" id="rpg" name="intereses" value="RPG">
+                    <label for="rpg">RPG</label>
+
+                    <br><br>
+
+                    <label for="bio">Biografía</label><br>
+
+                    <textarea id="bio" name="biografia" rows="5" maxlength="250"
+                        placeholder="Contanos un poco sobre vos..."></textarea>
+
+                </fieldset>
+
+                <br>
+
+                <button type="submit">Registrarme</button>
+
+            </form>
+
+        </section>
+
+        <hr>
+
+        <!-- ================= CONTACTO ================= -->
+
+        <section>
+
+            <h2>Contacto</h2>
+
+            <form action="https://formspree.io/f/TU_ENDPOINT" method="POST">
+
+                <label for="nombre2">Nombre</label><br>
+
+                <input type="text" id="nombre2" name="nombre" required autocomplete="name">
+
+                <br><br>
+
+                <label for="email2">Email</label><br>
+
+                <input type="email" id="email2" name="email" required autocomplete="email">
+
+                <br><br>
+
+                <label for="motivo">Motivo</label><br>
+
+                <select id="motivo" name="motivo" required>
+
+                    <option value="">Seleccione</option>
+
+                    <option>Soporte técnico</option>
+
+                    <option>Error en la cuenta</option>
+
+                    <option>Consulta</option>
+
+                    <option>Sugerencia</option>
+
+                </select>
+
+                <br><br>
+
+                <label for="mensaje">Mensaje</label><br>
+
+                <textarea id="mensaje" name="mensaje" rows="6" required></textarea>
+
+                <br><br>
+
+                <input type="checkbox" id="terminos" name="terminos" required>
+
+                <label for="terminos">
+                    Acepto los términos y condiciones
+                </label>
+
+                <br><br>
+
+                <button type="submit">
+                    Enviar mensaje
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>© 2026 GameZone</p>
+
+    </footer>
+
+</body>
+<link rel="stylesheet" href="style.css">
+</html>
